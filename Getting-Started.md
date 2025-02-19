@@ -1,1 +1,1 @@
-Welcome to the 2D_DayNightSystem wiki!
+# How to add to unity project
